@@ -1,4 +1,4 @@
-#  
+#  math for brainrots advanced Script offers the most advanced math for brainrots Script, with auto-upgrade and god mode. Perfect for dominating any
 
 
 
